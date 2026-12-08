@@ -85,15 +85,7 @@ Currently in Cologne, Germany.
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
-`2026-12-04` &nbsp; Pushed to `main` in [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
-
-`2026-12-06` &nbsp; Pushed to `main` in [saeed-kolivand-portfolio](https://github.com/saeedkolivand/saeed-kolivand-portfolio)
-
-`2026-12-03` &nbsp; Pushed to `main` in [crosskit](https://github.com/saeedkolivand/crosskit)
-
-`2026-12-04` &nbsp; Opened PR [#1645](https://github.com/saeedkolivand/ai-job-hunter-app/pull/1645) in [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
-
-`2026-12-04` &nbsp; Released [v0.169.0](https://github.com/saeedkolivand/ai-job-hunter-app/releases/tag/v0.169.0) of [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
+`2026-12-08` &nbsp; Opened PR [#1660](https://github.com/saeedkolivand/ai-job-hunter-app/pull/1660) in [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
 <!-- ACTIVITY:END -->
 
 ---

@@ -7,16 +7,16 @@
 <rect x="24" y="48" width="352" height="3" fill="#e2574c"/>
 <rect x="24" y="66" width="352" height="14" fill="#15120f" stroke="#f2ead9" stroke-width="2"/>
 <rect x="24.0" y="66" width="143.3" height="14" fill="#3178c6"/>
-<rect x="167.3" y="66" width="138.9" height="14" fill="#dea584"/>
-<rect x="306.2" y="66" width="23.5" height="14" fill="#f1e05a"/>
-<rect x="329.7" y="66" width="19.3" height="14" fill="#F05138"/>
-<rect x="349.0" y="66" width="13.3" height="14" fill="#A97BFF"/>
-<rect x="362.3" y="66" width="5.5" height="14" fill="#563d7c"/>
+<rect x="167.3" y="66" width="139.3" height="14" fill="#dea584"/>
+<rect x="306.5" y="66" width="23.4" height="14" fill="#f1e05a"/>
+<rect x="330.0" y="66" width="19.2" height="14" fill="#F05138"/>
+<rect x="349.2" y="66" width="13.2" height="14" fill="#A97BFF"/>
+<rect x="362.4" y="66" width="5.5" height="14" fill="#563d7c"/>
 <rect x="24" y="66" width="352" height="14" fill="none" stroke="#f2ead9" stroke-width="2"/>
 <rect x="25" y="99" width="10" height="10" fill="#3178c6" stroke="#f2ead9" stroke-width="1.5"/><text x="43" y="108" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">TypeScript 40.7%</text>
-<rect x="210" y="99" width="10" height="10" fill="#dea584" stroke="#f2ead9" stroke-width="1.5"/><text x="228" y="108" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">Rust 39.5%</text>
+<rect x="210" y="99" width="10" height="10" fill="#dea584" stroke="#f2ead9" stroke-width="1.5"/><text x="228" y="108" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">Rust 39.6%</text>
 <rect x="25" y="121" width="10" height="10" fill="#f1e05a" stroke="#f2ead9" stroke-width="1.5"/><text x="43" y="130" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">JavaScript 6.7%</text>
 <rect x="210" y="121" width="10" height="10" fill="#F05138" stroke="#f2ead9" stroke-width="1.5"/><text x="228" y="130" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">Swift 5.5%</text>
-<rect x="25" y="143" width="10" height="10" fill="#A97BFF" stroke="#f2ead9" stroke-width="1.5"/><text x="43" y="152" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">Kotlin 3.8%</text>
+<rect x="25" y="143" width="10" height="10" fill="#A97BFF" stroke="#f2ead9" stroke-width="1.5"/><text x="43" y="152" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">Kotlin 3.7%</text>
 <rect x="210" y="143" width="10" height="10" fill="#563d7c" stroke="#f2ead9" stroke-width="1.5"/><text x="228" y="152" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f2ead9" text-anchor="start">CSS 1.6%</text>
 </svg>
