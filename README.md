@@ -53,7 +53,7 @@
 
 <!-- BUILDING:START -->
 - **[ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)** — Local-first AI desktop assistant that scrapes job boards, matches roles to your resume, and auto-generates resumes & cover letters… `Tauri · Rust`
-- **[meta-stream](https://github.com/saeedkolivand/meta-stream)** — A pocket OBS for IRL streamers on iPhone, iPad and Android: scenes and widgets, audio mix, recording, SRTLA bonding, chat moderati… `SwiftUI · Swift`
+- **[saeed-kolivand-portfolio](https://github.com/saeedkolivand/saeed-kolivand-portfolio)** — Interactive 3D scroll-driven portfolio `Three.js · WebGL`
 - **[tour-planner](https://github.com/saeedkolivand/tour-planner)** — Photograph a DPD scanner's stop list and get the fastest delivery order: park-and-walk stops, Express first, one-tap navigation. R… `Next.js · Tailwind`
 <!-- BUILDING:END -->
 
@@ -85,7 +85,13 @@ Currently in Cologne, Germany.
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
-`2026-12-08` &nbsp; Opened PR [#1660](https://github.com/saeedkolivand/ai-job-hunter-app/pull/1660) in [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
+`2026-12-09` &nbsp; Opened PR [#1665](https://github.com/saeedkolivand/ai-job-hunter-app/pull/1665) in [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
+
+`2026-12-09` &nbsp; Released [v0.170.1](https://github.com/saeedkolivand/ai-job-hunter-app/releases/tag/v0.170.1) of [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
+
+`2026-12-08` &nbsp; Pushed to `feat/resume-reviewer-feedback` in [ai-job-hunter-app](https://github.com/saeedkolivand/ai-job-hunter-app)
+
+`2026-12-09` &nbsp; Opened PR [#53](https://github.com/saeedkolivand/meta-stream/pull/53) in [meta-stream](https://github.com/saeedkolivand/meta-stream)
 <!-- ACTIVITY:END -->
 
 ---
